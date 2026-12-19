@@ -2,17 +2,11 @@
 
 \<h3 align="center">Software Engineering Student | Full Stack Developer | AI/ML Enthusiast\</h3>
 
-\<p align="center">
-&#x20; 🌐 \<a href="[https://lense-portfolio.vercel.app/](https://lense-portfolio.vercel.app/)">\<strong>Visit My Portfolio Website\</strong>\</a>
-\</p>
+\<p align="center">   🌐 \<a href="[https://lense-portfolio.vercel.app/](https://lense-portfolio.vercel.app/)" target="\_blank">\<strong>Visit My Portfolio Website\</strong>\</a> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;JavaScript+%7C+TypeScript+%7C+Python;React+%7C+Node.js+%7C+PostgreSQL;Machine+Learning+Enthusiast;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;JavaScript+%7C+TypeScript+%7C+Python;React+%7C+Node.js+%7C+PostgreSQL;Machine+Learning+Enthusiast;Always+Learning+and+Building)" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;JavaScript+%7C+TypeScript+%7C+Python;React+%7C+Node.js+%7C+PostgreSQL;Machine+Learning+Enthusiast;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;JavaScript+%7C+TypeScript+%7C+Python;React+%7C+Node.js+%7C+PostgreSQL;Machine+Learning+Enthusiast;Always+Learning+and+Building)" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=lenso85&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=lenso85\&label=Profile%20Views\&color=blue\&style=flat)" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=lenso85&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=lenso85\&label=Profile%20Views\&color=blue\&style=flat)" /> \</p>
 
 ---
 
@@ -37,9 +31,7 @@
 
 ## 🎨 Frontend Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,vite,redux](https://skillicons.dev/icons?i=html,css,react,tailwind,vite,redux)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,vite,redux](https://skillicons.dev/icons?i=html,css,react,tailwind,vite,redux)" /> \</p>
 
 ---
 
@@ -109,19 +101,25 @@ An AI-based project using Convolutional Neural Networks to identify plant diseas
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=lenso85&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=lenso85\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=lenso85&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=lenso85\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 📈 Most Used Programming Languages
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lenso85&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=lenso85\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lenso85&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=lenso85\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 🔥 GitHub Contribution Streak
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=lenso85&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=lenso85\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=lenso85&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=lenso85\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
